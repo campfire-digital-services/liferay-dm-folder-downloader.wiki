@@ -14,9 +14,6 @@ To get started, refer to the [[Quickstart]] page.
 For more details, refer to the wiki child pages.
 
 
-## Sample Screens
+## Troubleshooting
 
-### Liferay Portal 6.1 EE
-![Liferay Portal 6.1 EE](https://portal.permeance.com.au/documents/10180/314337/dm-portlet-20130209.png/ce7e9acd-85fc-484f-a17f-1e2ffa6f849e)
-
-### Liferay Portal 6.2 EE
+To help with known issues, refer to the [[Troubleshooting]] page. 
