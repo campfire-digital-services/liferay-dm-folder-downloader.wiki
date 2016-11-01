@@ -12,9 +12,9 @@
 
 ### Solution(s)
 
-1/ Create Liferay Portal system exception properties file
+1/ Create Liferay Portal system exception properties file "system-ext.properties"
 
-FILE: LIFERAY_HOME/tomcat/lib/ext/system-ext-properties
+FILE: LIFERAY_HOME/tomcat/lib/ext/system-ext.properties
 
 ``
 liferay.dl.folder.actions.menu.ext=download_folder_zip,
