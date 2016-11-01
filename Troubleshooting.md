@@ -1,0 +1,26 @@
+## Topic - Download action is not displayed in file actions popup menu.
+
+### Affected Products
+
+* Liferay Portal 6.2 EE SP14 (6.2.10.15)
+
+### Symptoms
+
+* Download action is not displayed in file actions popup menu.
+* Lifeay Portal JVM system properties is missing expected system property "liferay.dl.folder.actions.menu.ext"
+
+
+### Solution(s)
+
+1/ Create Liferay Portal system exception properties file
+
+FILE: LIFERAY_HOME/tomcat/lib/ext/system-ext-properties
+
+``
+liferay.dl.folder.actions.menu.ext=download_folder_zip,
+``
+
+
+### Contribution
+
+Solution contributed by Jürgen Troschke <juergen.troschke@zit-bb.brandenburg.de>
