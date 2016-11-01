@@ -23,4 +23,4 @@ liferay.dl.folder.actions.menu.ext=download_folder_zip,
 
 ### Contribution
 
-Solution contributed by Jürgen Troschke <juergen.troschke@zit-bb.brandenburg.de>
+Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de)
