@@ -32,6 +32,7 @@ Edit file HOOK-PLUGIN/WEB-INF/web.xl and change value of element "load-on-startu
 e.g.
 
 ``
+
   <servlet>
 
     <servlet-name>Startup Servlet</servlet-name>
@@ -41,6 +42,7 @@ e.g.
        <load-on-startup>-1</load-on-startup>
 
   </servlet>
+
 ``
 
 NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de) and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>
