@@ -8,6 +8,7 @@
 
 * Download action is not displayed in file actions popup menu.
 * Lifeay Portal JVM system properties is missing expected system property "liferay.dl.folder.actions.menu.ext"
+* Liferay Portal is hosted by JBoss application server.
 
 
 ### Solution(s)
