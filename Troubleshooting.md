@@ -32,15 +32,15 @@ Edit file HOOK-PLUGIN/WEB-INF/web.xl and change value of element "load-on-startu
 e.g.
 
 ``
-<servlet>
+  <servlet>
 
-   <servlet-name>Startup Servlet</servlet-name>
+    <servlet-name>Startup Servlet</servlet-name>
 
        <servlet-class>au.com.permeance.liferay.portal.documentlibrary.servlet.DownloadFolderZipStartupServlet</servlet-class>
 
        <load-on-startup>-1</load-on-startup>
 
-</servlet>
+  </servlet>
 ``
 
 NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de) and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>
