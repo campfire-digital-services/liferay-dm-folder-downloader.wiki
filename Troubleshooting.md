@@ -12,20 +12,20 @@
 
 ### Solution(s)
 
-1/ Create Liferay Portal system exception properties file "system-ext.properties"
+#### 1/ Create Liferay Portal system exception properties file "system-ext.properties"
 
-FILE: LIFERAY_HOME/tomcat/lib/ext/system-ext.properties
+Create or edit file LIFERAY_HOME/tomcat/lib/ext/system-ext.properties and add or update property "liferay.dl.folder.actions.menu.ext".
+
+e.g.
 
 ``
 liferay.dl.folder.actions.menu.ext=download_folder_zip,
 ``
 
-### Contribution
-
-Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de)
+NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de)
 
 
-2/ Disable custom hook servlet load during startup.
+#### 2/ Disable custom hook servlet load during startup.
 
 Edit file HOOK-PLUGIN/WEB-INF/web.xl and change value of element "load-on-startup" to "-1".
 
@@ -43,4 +43,4 @@ e.g.
        </servlet>
 ``
 
-Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de) and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>
+NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de) and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>
