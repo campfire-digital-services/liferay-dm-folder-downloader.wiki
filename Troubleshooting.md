@@ -33,9 +33,13 @@ e.g.
 
 ``
 <servlet>
+
    <servlet-name>Startup Servlet</servlet-name>
+
        <servlet-class>au.com.permeance.liferay.portal.documentlibrary.servlet.DownloadFolderZipStartupServlet</servlet-class>
+
        <load-on-startup>-1</load-on-startup>
+
 </servlet>
 ``
 
