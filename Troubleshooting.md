@@ -22,7 +22,7 @@ e.g.
 liferay.dl.folder.actions.menu.ext=download_folder_zip,
 ``
 
-NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de)
+NOTE: Solution contributed by Jürgen Troschke <juergen.troschke@zit-bb.brandenburg.de>.
 
 
 #### 2/ Disable custom hook servlet load during startup.
@@ -45,4 +45,4 @@ e.g.
 
 
 
-NOTE: Solution contributed by Jürgen Troschke (juergen.troschke@zit-bb.brandenburg.de) and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>
+NOTE: Solution contributed by Jürgen Troschke <juergen.troschke@zit-bb.brandenburg.de> and Frank Hoffmann <frank.hoffmann@zit-bb.brandenburg.de>.
